@@ -1,0 +1,3 @@
+@echo off
+echo Starting Fashion Forge Frontend Server...
+npm run dev
