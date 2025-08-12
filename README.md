@@ -27,7 +27,7 @@ A comprehensive, installable Progressive Web App (PWA) for managing fashion busi
 ```sh
 # Clone the repository
 git clone <repository-url>
-cd fashion-forge-suite
+cd semester2myql
 
 # Install dependencies
 npm install
